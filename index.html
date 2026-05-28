@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="IT Student Portfolio showcasing technical skills, projects, and educational background.">
+  <title>ERWIN PALINGUBA — IT Student Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <!-- TODO: Replace with your first name or initials -->
+        <span class="logo-text">EP</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <label class="hamburger" for="menu-toggle">
+        <input type="checkbox" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / HOME ===================== -->
+  <header class="hero" id="home">
+    <div class="hero-particles">
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <!-- TODO: Replace with your full name -->
+      <h1 class="hero-name">ERWIN PALINGUBA</h1>
+      <!-- TODO: Replace with your course and year -->
+      <p class="hero-title">BS Information Technology — 3rd Year</p>
+      <!-- TODO: Replace with a short introduction about yourself -->
+      <p class="hero-intro">A passionate IT student dedicated to building innovative web solutions and continuously
+        learning new technologies.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <!-- TODO: Replace src with your profile picture path (e.g., images/profile.jpg) -->
+      <div class="hero-image-container">
+        <img src="images/profile.jpg" alt="Profile Picture" class="hero-image" id="profile-pic">
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== ABOUT ME ===================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Get to know me better</p>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-icon">🧑</div>
+            <h3>Personal Background</h3>
+            <!-- TODO: Write your personal background -->
+            <p>I'm from KABANKALAN CITY, NEGROS OCCIDENTAL. I grew up with a fascination for technology and how things
+              work behind the screen. I enjoy solving problems and creating things that make life easier.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">💡</div>
+            <h3>Why I Chose IT</h3>
+            <!-- TODO: Write your reason for choosing IT -->
+            <p>I chose Information Technology because I'm passionate about how software and systems can transform
+              everyday life. I want to be at the forefront of digital innovation.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">🎯</div>
+            <h3>Career Goals</h3>
+            <!-- TODO: Write your career goals -->
+            <p>My goal is to become a full-stack web developer, working on impactful projects that reach thousands of
+              users. I also aspire to contribute to open-source communities.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">🔧</div>
+            <h3>Technology Interests</h3>
+            <!-- TODO: Write your technology interests -->
+            <p>I'm deeply interested in web development, mobile app development, cloud computing, and cybersecurity. I
+              love exploring new frameworks and tools.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">💪</div>
+            <h3>Strengths</h3>
+            <!-- TODO: Write your strengths -->
+            <p>I'm a quick learner, detail-oriented, and a strong team player. I thrive under pressure and enjoy
+              tackling complex challenges head-on.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">🎮</div>
+            <h3>Hobbies</h3>
+            <!-- TODO: Write your hobbies -->
+            <p>When I'm not coding, I enjoy playing video games, watching tech YouTube channels, exploring photography,
+              and spending time with friends.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TECHNICAL SKILLS ===================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">Technologies I work with</p>
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <div class="skill-icon">&#60;/&#62;</div>
+            <h3>HTML</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 90%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 85%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">85%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 75%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">75%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">⚛️</div>
+            <h3>React</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 70%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">70%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🗃️</div>
+            <h3>MySQL</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 65%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">65%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>Networking Basics</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 60%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">60%</span>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🔧</div>
+            <h3>Computer Troubleshooting</h3>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--skill-level: 80%"></div>
+            </div>
+            <!-- TODO: Adjust --skill-level percentage to your actual skill level -->
+            <span class="skill-percent">80%</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-subtitle">Some things I've built</p>
+        <div class="projects-grid">
+
+          <!-- PROJECT 1 -->
+          <article class="project-card">
+            <!-- TODO: Replace with your project 1 screenshot (e.g., images/project1.png) -->
+            <div class="project-image">
+              <img src="images/citivoice.png" alt="Project 1 Screenshot">
+              <div class="project-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <!-- TODO: Replace with your project 1 title -->
+              <h3>CITIVOICE</h3>
+              <!-- TODO: Replace with your project 1 description -->
+              <p>CitiVoice is a full-stack community management and civic reporting platform that connects citizens with
+                local government administrators.</p>
+              <div class="project-tech">
+                <!-- TODO: Replace with the technologies you used -->
+                <span class="tech-tag">React 19</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card">
+            <!-- TODO: Replace with your project 2 screenshot (e.g., images/project2.png) -->
+            <div class="project-image">
+              <img src="images/SwiftCart.png" alt="Project 2 Screenshot">
+              <div class="project-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <!-- TODO: Replace with your project 2 title -->
+              <h3>SwiftCart</h3>
+              <!-- TODO: Replace with your project 2 description -->
+              <p>SwiftCart is a state-of-the-art, feature-complete, production-ready full-stack e-commerce mobile
+                application. It features a stunning, premium Coral-Red brand identity, dynamic pixel-perfect layouts,
+                client-side response caching, and extensive integrations with native smartphone hardware.</p>
+              <div class="project-tech">
+                <!-- TODO: Replace with the technologies you used -->
+                <span class="tech-tag">React Native</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project-card">
+            <!-- TODO: Replace with your project 3 screenshot (e.g., images/project3.png) -->
+            <div class="project-image">
+              <img src="images/illumina.png" alt="Project 3 Screenshot">
+              <div class="project-overlay">
+                <span>View Details</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <!-- TODO: Replace with your project 3 title -->
+              <h3>Illumina</h3>
+              <!-- TODO: Replace with your project 3 description -->
+              <p>Lumina is a stunning CSS-animated landing page showcasing modern web design built entirely with pure
+                HTML and CSS—no JavaScript required.</p>
+              <div class="project-tech">
+                <!-- TODO: Replace with the technologies you used -->
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section education" id="education">
+      <div class="container">
+        <h2 class="section-title">Educational Background</h2>
+        <p class="section-subtitle">My academic journey</p>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">
+                <!-- TODO: Replace with your college years (e.g., 2023 – Present) -->
+                2023 – Present
+              </span>
+              <h3>College</h3>
+              <!-- TODO: Replace with your college/university name -->
+              <p class="timeline-school">Kabankalan Catholic Colleg Inc.</p>
+              <p>BS Information Technology</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">
+                <!-- TODO: Replace with your SHS years (e.g., 2021 – 2023) -->
+                2021 – 2023
+              </span>
+              <h3>Senior High School</h3>
+              <!-- TODO: Replace with your SHS name -->
+              <p class="timeline-school">Florentino Galang Sr. National High School</p>
+              <!-- TODO: Replace with your strand -->
+              <p>STEM - Science, Technology, Engineering, and Mathematics</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">
+                <!-- TODO: Replace with your JHS years (e.g., 2017 – 2021) -->
+                2017 – 2021
+              </span>
+              <h3>Junior High School</h3>
+              <!-- TODO: Replace with your JHS name -->
+              <p class="timeline-school">Florentino Galang Sr. National High School</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">
+                <!-- TODO: Replace with your elementary years (e.g., 2011 – 2017) -->
+                2011 – 2017
+              </span>
+              <h3>Elementary</h3>
+              <!-- TODO: Replace with your elementary school name -->
+              <p class="timeline-school">Cara-an Elementary School</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's connect</p>
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h3>Email</h3>
+                <!-- TODO: Replace with your email address -->
+                <p>palingubaerwin029@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📱</div>
+              <div>
+                <h3>Phone</h3>
+                <!-- TODO: Replace with your phone number -->
+                <p>+63 9482896262</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📘</div>
+              <div>
+                <h3>Facebook</h3>
+                <!-- TODO: Replace with your Facebook profile link and name -->
+                <a href="https://facebook.com/profile.php?id=61578725348620"
+                  class="contact-link">facebook.com/profile.php?id=61578725348620</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">💻</div>
+              <div>
+                <h3>GitHub</h3>
+                <!-- TODO: Replace with your GitHub profile link (optional) -->
+                <a href="https://github.com/palingubaerwin029-ai"
+                  class="contact-link">github.com/palingubaerwin029-ai</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <!-- TODO: Replace with your name -->
+      <p>&copy; 2026 ERWIN PALINGUBA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+
+</body>
+
+</html>
